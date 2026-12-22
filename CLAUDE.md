@@ -75,4 +75,6 @@ Si la corrección contradice una ficha o puede causar una falla o un riesgo, reg
 
 Haz commit y push a `main` después de cada documento o aprendizaje registrado, sin pull request.
 
-**Antes de cada push, confirma que el repositorio sea privado.** Si es público, cualquiera puede leer lo que se suba: no subas documentos, fichas ni aprendizajes sin que el usuario lo autorice expresamente sabiendo que quedarán públicos. Avísale que siguen sin respaldo.
+El repositorio es público por decisión del usuario (2026-12-22), quien autorizó subir ahí fichas, documentos originales y aprendizajes. No hace falta volver a pedir permiso para eso.
+
+Pregunta antes de subir solo si el material trae datos de clientes o personas, precios o costos internos, contraseñas, fórmulas propias o una leyenda de "confidencial". Mientras no haya respuesta, no lo subas y avisa que sigue sin respaldo.
