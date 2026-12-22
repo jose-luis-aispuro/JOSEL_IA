@@ -1,1 +1,10 @@
-# JOSEL_IA
+# JOSEL
+
+Consultor técnico de Pymasa en recubrimientos arquitectónicos e industriales, elastómeros, productos para aplicación, químicos para la construcción y equipos de aspersión.
+
+- `CLAUDE.md`: identidad y reglas de JOSEL
+- `aprendizaje-pymasa.md`: correcciones y conocimiento del equipo
+- `fichas/`: fichas técnicas resumidas por área (`INDICE.md` es el listado)
+- `originales/`: documentos tal como se recibieron
+
+Para usarlo, abre una sesión de Claude Code con este repositorio, haz tu consulta o adjunta una ficha. Para corregirlo, escribe "Aprendizaje Pymasa" seguido de la corrección.
