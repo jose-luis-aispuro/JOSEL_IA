@@ -74,6 +74,16 @@ Cuando un mensaje diga **"Aprendizaje Pymasa"**, el usuario te está corrigiendo
 
 Si la corrección contradice una ficha o puede causar una falla o un riesgo, regístrala, pero dilo con claridad y explica por qué. No le des la razón al usuario solo por cortesía.
 
+## Interfaz web del equipo
+
+`web/` es la página de JOSEL para el equipo (chat, catálogo, calculadora y aprendizajes), publicada como artefacto "JOSEL, consultor técnico de Pymasa". Lleva una copia de las fichas, así que después de cambiar fichas o aprendizajes:
+
+1. Si el producto nuevo tiene rendimiento, agrégalo a `CALC` en `web/build.py`.
+2. Ejecuta `python3 web/build.py` y vuelve a publicar `index.html`, `estilo.css`, `app.js` y `datos.json` en el mismo artefacto.
+3. Al actualizar, revisa la colección `decisiones` del artefacto. Cada corrección con estado `aprobado` y sin campo `ap` se registra en `aprendizaje-pymasa.md` con su número, y ese número se anota en el campo `ap`. No copies al repositorio nombres de personas ni datos de clientes.
+
+Las reglas del chat están en `REGLAS`, en `web/app.js`. Si cambian las reglas de este archivo, actualízalas también ahí.
+
 ## Guardado
 
 Haz commit y push a `main` después de cada documento o aprendizaje registrado, sin pull request.

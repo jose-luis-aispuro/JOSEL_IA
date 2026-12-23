@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JOSEL, consultor técnico de Pymasa</title>
+<meta name="claude:search" content="JOSEL es el consultor técnico de recubrimientos del equipo Pymasa. Se le consulta por chat y responde con las fichas técnicas cargadas. Incluye catálogo de productos con su ficha, calculadora de material y una sección de aprendizajes para proponer y aprobar correcciones. Pantalla blanca con azul rey y naranja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="app">
+  <aside id="riel">
+    <div class="marca"><b>JOSEL</b><span>Consultor técnico de Pymasa</span></div>
+    <nav aria-label="Secciones">
+      <a href="#consulta">Consulta</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#calculadora">Calculadora</a>
+      <a href="#aprendizajes">Aprendizajes<i id="npend" hidden></i></a>
+    </nav>
+    <section id="hist">
+      <button id="nueva" type="button">Nueva consulta</button>
+      <h2>Consultas anteriores</h2>
+      <ul id="lista"></ul>
+      <p id="histnota"></p>
+    </section>
+  </aside>
+
+  <main>
+    <section id="v-consulta" class="vista">
+      <div id="chat" aria-live="polite">
+        <div id="inicio">
+          <h1>¿Qué vas a recubrir?</h1>
+          <p>Describe la superficie, su estado y dónde está. Respondo con las fichas técnicas y te digo de dónde sale cada dato.</p>
+          <div id="muestras"></div>
+        </div>
+        <div id="mensajes"></div>
+      </div>
+      <form id="caja">
+        <div id="aviso" role="status" hidden></div>
+        <div class="fila">
+          <label class="oculto" for="texto">Tu consulta</label>
+          <textarea id="texto" rows="1" placeholder="Ej. Losa de 80 m² con goteras, ya tiene impermeabilizante viejo"></textarea>
+          <button id="enviar" type="submit">Preguntar</button>
+        </div>
+        <p class="pie">JOSEL puede equivocarse. Confirma en la ficha antes de cotizar o aplicar.</p>
+      </form>
+    </section>
+
+    <section id="v-catalogo" class="vista" hidden>
+      <header class="cab"><h1>Catálogo</h1><p id="cuenta"></p>
+        <label class="oculto" for="q">Buscar producto</label>
+        <input id="q" type="search" placeholder="Código, nombre o problema: 1415, salitre, tráfico">
+        <div id="filtros" role="group" aria-label="Filtrar por área"></div>
+      </header>
+      <div id="productos"></div>
+    </section>
+
+    <section id="v-calculadora" class="vista" hidden>
+      <header class="cab"><h1>Calculadora de material</h1></header>
+      <div class="calc">
+        <form id="fcalc">
+          <label for="c-prod">Producto</label><select id="c-prod"></select>
+          <div class="dos">
+            <div><label for="c-area" id="l-area">Superficie (m²)</label><input id="c-area" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+            <div id="d-manos"><label for="c-manos">Manos</label><input id="c-manos" type="number" inputmode="numeric" min="1" max="6" step="1" value="2"></div>
+            <div id="d-ancho" hidden><label for="c-ancho">Ancho de franja (cm)</label><input id="c-ancho" type="number" inputmode="decimal" min="1" step="any" value="10"></div>
+            <div><label for="c-merma">Merma (%)</label><input id="c-merma" type="number" inputmode="decimal" min="0" max="80" step="any" value="10"></div>
+          </div>
+          <p class="nota">El rendimiento de las fichas es teórico. La merma cubre rugosidad, porosidad y desperdicio; ajústala según la obra.</p>
+        </form>
+        <div id="res" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="v-aprendizajes" class="vista" hidden>
+      <header class="cab"><h1>Aprendizaje Pymasa</h1>
+        <p>Si JOSEL se equivocó o conoces una mejor respuesta, regístrala aquí. JOSEL la usa cuando el responsable la aprueba.</p></header>
+      <div class="apr">
+        <form id="fapr">
+          <label for="a-tema">Producto o tema</label><input id="a-tema" maxlength="160" required placeholder="Ej. 1415 en sótanos">
+          <label for="a-dijo">Lo que respondió JOSEL (opcional)</label><textarea id="a-dijo" rows="3" maxlength="3000"></textarea>
+          <label for="a-bien">Lo correcto</label><textarea id="a-bien" rows="4" maxlength="3000" required></textarea>
+          <label for="a-cuando">Cuándo aplica (opcional)</label><input id="a-cuando" maxlength="600" placeholder="Superficie, clima, uso, límites">
+          <label for="a-sust">Cómo lo sabes (opcional)</label><input id="a-sust" maxlength="600" placeholder="Experiencia en obra, fabricante, prueba">
+          <button type="submit" id="a-env">Proponer corrección</button>
+          <p id="a-msg" role="status"></p>
+        </form>
+        <div id="listas"></div>
+      </div>
+    </section>
+  </main>
+</div>
+<dialog id="ficha" aria-labelledby="f-tit"><div class="fcab"><h2 id="f-tit"></h2><button type="button" id="f-x">Cerrar</button></div><div id="f-acc"></div><div id="f-cuerpo" class="md"></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>

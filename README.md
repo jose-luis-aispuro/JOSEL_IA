@@ -6,5 +6,6 @@ Consultor técnico de Pymasa en recubrimientos arquitectónicos e industriales, 
 - `aprendizaje-pymasa.md`: correcciones y conocimiento del equipo
 - `fichas/`: fichas técnicas resumidas por área (`INDICE.md` es el listado; `GUIA-SELECCION.md`, `SEGURIDAD.md` y `PENDIENTES.md` son consultas rápidas)
 - `originales/`: documentos tal como se recibieron
+- `web/`: interfaz web para el equipo (`build.py` genera sus datos a partir de las fichas)
 
 Para usarlo, abre una sesión de Claude Code con este repositorio, haz tu consulta o adjunta una ficha. Para corregirlo, escribe "Aprendizaje Pymasa" seguido de la corrección.
