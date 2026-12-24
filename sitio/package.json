@@ -1,0 +1,13 @@
+{
+  "name": "josel-sitio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio propio de JOSEL con usuarios y contraseña",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning servidor.js",
+    "test": "node --disable-warning=ExperimentalWarning --test prueba.js"
+  },
+  "engines": { "node": ">=22.13 <23" },
+  "dependencies": { "@anthropic-ai/sdk": "1.25.0" }
+}

@@ -1,3 +1,7 @@
 # Precios y contratipos: solo en la página privada, nunca en este repositorio público
 web/precios.json
 *.xlsx
+
+# Sitio propio: dependencias y base de datos local
+node_modules/
+sitio/datos/

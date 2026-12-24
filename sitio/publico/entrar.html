@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/estilo.css">
+<title>Entrar a JOSEL</title>
+</head>
+<body class="suelta">
+<main class="puerta">
+  <div><b>JOSEL</b><p>Consultor técnico de Pymasa</p></div>
+  <form id="entrar">
+    <h1>Entrar</h1>
+    <label for="usuario">Usuario</label><input id="usuario" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required autofocus>
+    <label for="clave">Contraseña</label><input id="clave" name="password" type="password" autocomplete="current-password" required>
+    <button class="pri" type="submit">Entrar</button>
+    <p class="err" role="alert"></p>
+    <p class="nota">Si olvidaste tu contraseña, pide otra al administrador.</p>
+  </form>
+</main>
+<script src="/acceso.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/estilo.css">
+<title>Cambiar contraseña de JOSEL</title>
+</head>
+<body class="suelta">
+<main class="puerta">
+  <div><b>JOSEL</b><p>Consultor técnico de Pymasa</p></div>
+  <form id="cambiar">
+    <h1>Cambiar contraseña</h1>
+    <label for="actual">Contraseña actual o temporal</label><input id="actual" type="password" autocomplete="current-password" required autofocus>
+    <label for="nueva">Contraseña nueva, de 10 caracteres o más</label><input id="nueva" type="password" autocomplete="new-password" minlength="10" required>
+    <label for="otra">Repite la contraseña nueva</label><input id="otra" type="password" autocomplete="new-password" minlength="10" required>
+    <button class="pri" type="submit">Guardar y entrar</button>
+    <p class="err" role="alert"></p>
+  </form>
+</main>
+<script src="/acceso.js"></script>
+</body>
+</html>

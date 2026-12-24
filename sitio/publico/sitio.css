@@ -1,0 +1,24 @@
+
+/* ---------- Sitio propio: acceso y administración ---------- */
+#cuenta-usuario{border-top:1px solid #ffffff40;margin-top:10px;padding:10px 12px 0;display:flex;flex-wrap:wrap;gap:0 14px;align-items:center;font-size:14px}
+#cuenta-usuario b{flex-basis:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#cuenta-usuario a,#cuenta-usuario button{color:#fff;background:none;border:0;padding:0;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:3px}
+html:has(body.suelta),body.suelta{height:auto;overflow:visible}
+.puerta{min-height:100dvh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.puerta>div{background:var(--rey);color:#fff;padding:clamp(24px,6vw,72px);display:flex;flex-direction:column;justify-content:flex-end}
+.puerta>div b{font-size:clamp(56px,10vw,120px);font-weight:800;font-stretch:125%;line-height:.95}.puerta>div p{color:#dbe2ff;font-size:18px;margin-top:10px}
+.puerta form{align-self:center;padding:clamp(24px,6vw,72px);width:100%;max-width:520px}.puerta h1{font-size:30px;margin-bottom:10px}
+.pri{background:var(--nar);color:var(--tinta);border:0;border-radius:6px;font-weight:700;padding:0 20px;min-height:46px}.puerta .pri{margin-top:22px;width:100%}
+.puerta .err:empty,.adm .err:empty{display:none}
+.adm{max-width:1080px;margin:auto;padding:clamp(20px,4vw,44px) clamp(16px,4vw,40px) 64px}.adm h2{font-size:23px;margin:40px 0 6px}.adm h2+p{color:var(--sua);max-width:68ch;margin-bottom:12px}
+.adm .volver{color:var(--enl);display:inline-flex;min-height:44px;align-items:center}
+.gasto{background:var(--rey);color:#fff;border-radius:8px;padding:24px;margin-top:20px}.gasto strong{display:block;font-size:clamp(34px,5vw,50px);font-weight:800;font-stretch:112%;line-height:1.1}
+.gasto progress{width:100%;height:10px;margin:12px 0 0;accent-color:var(--nar);appearance:none;border:0;border-radius:99px;overflow:hidden;background:#ffffff40}.gasto progress::-webkit-progress-bar{background:#ffffff40}.gasto progress::-webkit-progress-value{background:var(--nar)}.gasto progress::-moz-progress-bar{background:var(--nar)}
+.adm form.linea{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end}.adm form.linea label{margin-top:0}
+#personas{margin-top:20px}.persona{border-top:1px solid var(--linea);padding:14px 0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:12px 20px;align-items:center}
+.persona small{display:block;color:var(--sua);font-size:14px}.persona.fuera{opacity:.65}.persona .acc{margin:0;justify-content:flex-end}
+.nueva-clave{background:var(--ojo);border-radius:6px;padding:14px 16px;margin:14px 0}.nueva-clave code{font-size:19px;font-weight:700;user-select:all}
+.adm .marcar{display:flex;gap:8px;align-items:center;min-height:46px;font-weight:600}.adm .marcar input{width:20px;min-height:20px}
+@media(max-width:860px){#cuenta-usuario{border:0;margin:0;padding:0 2px;gap:0 12px;order:-1;font-size:13px}#cuenta-usuario b{display:none}
+.puerta{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.puerta>div{padding:28px 24px}.puerta>div b{font-size:52px}.puerta form{align-self:start}
+.persona{grid-template-columns:minmax(0,1fr)}.persona .acc{justify-content:flex-start}}

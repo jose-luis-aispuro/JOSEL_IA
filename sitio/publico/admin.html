@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/estilo.css">
+<title>Administrar JOSEL</title>
+</head>
+<body class="suelta">
+<main class="adm">
+  <a class="volver" href="/">Volver a JOSEL</a>
+  <h1>Administrar</h1>
+  <p class="err" id="error" role="alert"></p>
+  <section class="gasto" aria-live="polite"><span>Gasto de este mes en consultas</span><strong id="gasto">…</strong><progress id="barra" max="1" value="0" aria-label="Avance del tope mensual"></progress></section>
+  <form id="ajustes" class="linea" style="margin-top:16px">
+    <div><label for="limite">Tope mensual (US$)</label><input id="limite" type="number" min="0" step="any" inputmode="decimal" required></div>
+    <div><label for="modelo">Modelo</label><select id="modelo"></select></div>
+    <button class="pri" type="submit">Guardar</button>
+  </form>
+  <p class="nota">Al llegar al tope, el chat se detiene hasta el mes siguiente. El gasto es una estimación; el cobro exacto está en tu cuenta de Claude Console.</p>
+
+  <h2>Equipo</h2>
+  <p>Cada persona entra con su usuario. La contraseña temporal se muestra una sola vez y tendrá que cambiarla al entrar.</p>
+  <form id="alta" class="linea">
+    <div><label for="nombre">Nombre</label><input id="nombre" maxlength="80" required></div>
+    <div><label for="usuario">Usuario</label><input id="usuario" maxlength="40" autocapitalize="none" spellcheck="false" required placeholder="Ej. ana.lopez"></div>
+    <div><label for="tope">Tope US$ (opcional)</label><input id="tope" type="number" min="0" step="any" inputmode="decimal"></div>
+    <label class="marcar"><input id="esadmin" type="checkbox"> Administrador</label>
+    <button class="pri" type="submit">Agregar persona</button>
+  </form>
+  <div id="clave" role="status"></div>
+  <div id="personas"></div>
+
+  <h2>Precios y contratipos</h2>
+  <p id="hayprecios"></p>
+  <input id="archivo" type="file" accept=".json,application/json" aria-label="Archivo precios.json">
+  <p id="pmsg" role="status" class="nota"></p>
+
+  <h2>Correcciones aprobadas</h2>
+  <p id="aprob"></p>
+  <div class="acc"><a class="sec" href="/api/admin/aprobadas" download>Descargar correcciones</a></div>
+</main>
+<script src="/admin.js"></script>
+</body>
+</html>

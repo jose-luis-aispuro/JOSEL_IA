@@ -1,0 +1,26 @@
+# Alojamiento del sitio de JOSEL en Render. Las variables con "sync: false" se piden al crear el sitio y nunca se guardan aquí.
+services:
+  - type: web
+    name: josel
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --prefix sitio
+    startCommand: npm start --prefix sitio
+    healthCheckPath: /salud
+    disk:
+      name: josel-datos
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 22.24.0
+      - key: NODE_ENV
+        value: production
+      - key: TZ
+        value: America/Mexico_City
+      - key: DATOS_DIR
+        value: /var/data
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ADMIN_CLAVE
+        sync: false

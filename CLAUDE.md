@@ -79,18 +79,27 @@ Si la corrección contradice una ficha o puede causar una falla o un riesgo, reg
 `web/` es la página de JOSEL para el equipo (chat, catálogo, calculadora y aprendizajes), publicada como artefacto "JOSEL, consultor técnico de Pymasa". Lleva una copia de las fichas, así que después de cambiar fichas o aprendizajes:
 
 1. Si el producto nuevo tiene rendimiento, agrégalo a `CALC` en `web/build.py`.
-2. Ejecuta `python3 web/build.py` y vuelve a publicar `index.html`, `estilo.css`, `app.js` y `datos.json` en el mismo artefacto, sin quitar `precios.json`.
+2. Ejecuta `python3 web/build.py` y vuelve a publicar `index.html`, `estilo.css`, `nucleo.js`, `app.js` y `datos.json` en el mismo artefacto, sin quitar `precios.json`.
 3. Al actualizar, revisa la colección `decisiones` del artefacto. Cada corrección con estado `aprobado` y sin campo `ap` se registra en `aprendizaje-pymasa.md` con su número, y ese número se anota en el campo `ap`. No copies al repositorio nombres de personas ni datos de clientes.
 
-Las reglas del chat están en `REGLAS`, en `web/app.js`. Si cambian las reglas de este archivo, actualízalas también ahí.
+Las reglas del chat, las herramientas y los cálculos están en `web/nucleo.js`, que también usa el sitio propio. Las reglas son `REGLAS`. Si cambian las reglas de este archivo, actualízalas también ahí.
+
+### Sitio propio
+
+`sitio/` es un servidor (Node) que sirve la misma página de `web/` con usuario y contraseña, para el personal sin cuenta de Claude. Llama a la API de Claude con la clave de la empresa. `render.yaml` describe el alojamiento y `sitio/README.md` los pasos para ponerlo en línea.
+
+- La clave de la API, las contraseñas, los precios, el historial y el consumo viven solo en el alojamiento. Nunca en este repositorio.
+- Si cambias `sitio/`, `web/app.js` o `web/nucleo.js`, ejecuta `npm test` dentro de `sitio/` antes de guardar.
+- Un cambio en `main` actualiza el sitio en unos minutos, así que ejecuta siempre `python3 web/build.py` después de cambiar fichas o aprendizajes.
+- Las correcciones aprobadas ahí llegan como `correcciones-aprobadas.md`, que descarga el administrador. Al registrarlas en `aprendizaje-pymasa.md`, conserva el renglón "Clave en el sitio": así el sitio sabe que ya están registradas y no las repite.
 
 ### Precios y contratipos
 
-Viven solo en `precios.json`, dentro del artefacto privado. **Nunca los subas a este repositorio**, que es público (`.gitignore` ya excluye ese archivo y los Excel), ni los escribas en fichas, commits o aprendizajes.
+Viven solo en `precios.json`, dentro del artefacto privado y del sitio propio (el administrador lo sube en "Administrar"). **Nunca los subas a este repositorio**, que es público (`.gitignore` ya excluye ese archivo y los Excel), ni los escribas en fichas, commits o aprendizajes.
 
 - Para consultarlos o cambiarlos, lee `precios.json` del artefacto, modifícalo fuera del repositorio y vuelve a publicarlo ahí.
 - Cada precio lleva: código `c`, clave `s`, nombre `n`, variante `v`, contenido `q`, unidad `u`, precio `p`, IVA `iva`, lista `l`, vigencia `vig` y `nota`. Sin `vig`, el precio se muestra como "por confirmar".
-- Cada contratipo lleva: código `c`, nombre `n`, marca `m`, producto `p`, nivel `niv` y `nota`. Hoy todos están por validar: nunca los presentes como equivalentes. Cuando lleguen validados, ajusta también la función `comercial` de `web/app.js`, que hoy los rotula a todos así.
+- Cada contratipo lleva: código `c`, nombre `n`, marca `m`, producto `p`, nivel `niv` y `nota`. Hoy todos están por validar: nunca los presentes como equivalentes. Cuando lleguen validados, ajusta también la función `comercial` de `web/nucleo.js`, que hoy los rotula a todos así.
 - Cuando llegue un Excel nuevo, compáralo con lo cargado, da un resumen y pide confirmación antes de reemplazar.
 
 ## Guardado
