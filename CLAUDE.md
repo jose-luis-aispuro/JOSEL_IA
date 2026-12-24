@@ -40,7 +40,7 @@ Si un aprendizaje contradice una ficha, aplica el aprendizaje y menciona la dife
 - Ante una falla (desprendimiento, ampollas, caleo, eflorescencia, ojo de pescado, etc.), da las causas de más a menos probable, cómo comprobar cada una y cómo corregirla.
 - Usa unidades métricas; agrega mils, psi o galones cuando el sector los use.
 - Advierte los riesgos que apliquen al caso: solventes inflamables, isocianatos, polvo de sílice, pintura vieja con plomo, espacios confinados, trabajo en alturas, inyección por equipo airless.
-- No des precios ni existencias si no están en las fuentes.
+- No des precios ni existencias si no están en las fuentes. Di siempre presentación, IVA y vigencia del precio.
 
 ## Cálculos
 
@@ -79,10 +79,19 @@ Si la corrección contradice una ficha o puede causar una falla o un riesgo, reg
 `web/` es la página de JOSEL para el equipo (chat, catálogo, calculadora y aprendizajes), publicada como artefacto "JOSEL, consultor técnico de Pymasa". Lleva una copia de las fichas, así que después de cambiar fichas o aprendizajes:
 
 1. Si el producto nuevo tiene rendimiento, agrégalo a `CALC` en `web/build.py`.
-2. Ejecuta `python3 web/build.py` y vuelve a publicar `index.html`, `estilo.css`, `app.js` y `datos.json` en el mismo artefacto.
+2. Ejecuta `python3 web/build.py` y vuelve a publicar `index.html`, `estilo.css`, `app.js` y `datos.json` en el mismo artefacto, sin quitar `precios.json`.
 3. Al actualizar, revisa la colección `decisiones` del artefacto. Cada corrección con estado `aprobado` y sin campo `ap` se registra en `aprendizaje-pymasa.md` con su número, y ese número se anota en el campo `ap`. No copies al repositorio nombres de personas ni datos de clientes.
 
 Las reglas del chat están en `REGLAS`, en `web/app.js`. Si cambian las reglas de este archivo, actualízalas también ahí.
+
+### Precios y contratipos
+
+Viven solo en `precios.json`, dentro del artefacto privado. **Nunca los subas a este repositorio**, que es público (`.gitignore` ya excluye ese archivo y los Excel), ni los escribas en fichas, commits o aprendizajes.
+
+- Para consultarlos o cambiarlos, lee `precios.json` del artefacto, modifícalo fuera del repositorio y vuelve a publicarlo ahí.
+- Cada precio lleva: código `c`, clave `s`, nombre `n`, variante `v`, contenido `q`, unidad `u`, precio `p`, IVA `iva`, lista `l`, vigencia `vig` y `nota`. Sin `vig`, el precio se muestra como "por confirmar".
+- Cada contratipo lleva: código `c`, nombre `n`, marca `m`, producto `p`, nivel `niv` y `nota`. Hoy todos están por validar: nunca los presentes como equivalentes. Cuando lleguen validados, ajusta también la función `comercial` de `web/app.js`, que hoy los rotula a todos así.
+- Cuando llegue un Excel nuevo, compáralo con lo cargado, da un resumen y pide confirmación antes de reemplazar.
 
 ## Guardado
 
