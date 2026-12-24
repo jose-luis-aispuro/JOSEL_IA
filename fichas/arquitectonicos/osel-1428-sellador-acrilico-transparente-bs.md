@@ -5,13 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Sellador acrílico base solvente, aspecto mojado
 - Revisión del documento: Abril 2013
-- Original: `originales/FICHA TECNICA (INFO 1428).pdf`
-- Cargado el: 2026-12-22
+- Original: `originales/FICHA TECNICA 1428.pdf`
+- Cargado el: 2026-12-22; documento recibido otra vez el 2026-12-24, sin cambios
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- Vida en almacén: 30 meses en la ficha y 24 en la hoja de seguridad. Usar 24.
 - Documento de 2013: confirmar que siga vigente.
 - No indica tiempo entre manos: solo "deje orear".
 
@@ -94,7 +95,8 @@ Recomendaciones para su aplicación con Equipo de Aspersión Airless
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- Palabra de advertencia: Atención. Peligros: líquido inflamable (H226); puede ser nocivo si se ingiere (H303); nocivo en contacto con la piel (H312); nocivo si se inhala (H332); irrita la piel (H315). Punto de inflamación: 25 °C. Vida en almacén según la HDS: 24 meses. Hoja: revisión 08/05/2019. Archivo: `originales/HOJA DE SEGURIDAD 1428.pdf`
+- Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados
 

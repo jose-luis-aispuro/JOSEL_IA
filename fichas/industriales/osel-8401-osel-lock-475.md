@@ -5,13 +5,14 @@
 - Área: Industriales
 - Resumen: Epóxico-poliamida 1:1 autoimprimante, RP-6 Mod / RA-26 Mod
 - Revisión del documento: 06/02/23 (como aparece: 06/0223)
-- Original: `originales/FICHA TÉCNICA (INFO 8401).pdf`
+- Original: `originales/FICHA TÉCNICA (INFO 8401).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20T%C3%89CNICA%20%28INFO%208401%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - Solo el color **Blanco** cumple para agua potable y uso sanitario.
 - No indica tiempo máximo de repintado. Pedirlo a Osel: en epóxicos, pasado ese plazo suele requerirse lijar [Conocimiento general].
 - La hoja de seguridad incluye rojo óxido y bases que la lista de colores de la ficha no menciona.
@@ -91,10 +92,10 @@ Aplicar solo cuando la temperatura del aire y del sustrato esté entre 10 y 36 �
 
 ## Seguridad (hoja de seguridad)
 
-- **0021A Blanco.** Palabra de advertencia: Atención. Peligros: líquido inflamable (H226); puede ser nocivo en contacto con la piel (H313); irrita la piel (H315); puede causar alergia en la piel (H317); irritación ocular grave (H319); nocivo si se inhala (H332). Punto de inflamación: 23 °C. Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS8401-0021A (INFO 8401).pdf`
-- **0024A Rojo óxido.** Palabra de advertencia: Atención. Peligros: líquido inflamable (H226); nocivo en contacto con la piel (H312); irrita la piel (H315); puede causar alergia en la piel (H317); irritación ocular grave (H319); nocivo si se inhala (H332). Punto de inflamación: 23 °C. Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS8401-0024A (INFO 8401).pdf`
-- **0060A, 0062A y 0064A bases.** Palabra de advertencia: Peligro. Peligros: líquido muy inflamable (H225); nocivo en contacto con la piel (H312); irrita la piel (H315); puede causar alergia en la piel (H317); irritación ocular grave (H319); nocivo si se inhala (H332). Punto de inflamación: 22 °C. Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS8401-0060A_0062A_0064A (INFO 8401).pdf`
-- **0098A Negro.** Palabra de advertencia: Atención. Peligros: líquido inflamable (H226); nocivo en contacto con la piel (H312); irrita la piel (H315); puede causar alergia en la piel (H317); irritación ocular grave (H319); nocivo si se inhala (H332). Punto de inflamación: 28 °C. Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS8401-0098A (INFO 8401).pdf`
+- **0021A Blanco.** Palabra de advertencia: Atención. Peligros: líquido inflamable (H226); puede ser nocivo en contacto con la piel (H313); irrita la piel (H315); puede causar alergia en la piel (H317); irritación ocular grave (H319); nocivo si se inhala (H332). Punto de inflamación: 23 °C. Vida en almacén según la HDS: 30 meses. Hoja: revisión 15/01/2026. Archivo: `originales/HOJA DE SEGURIDAD 8401-0021A.pdf`
+- **0024A Rojo óxido.** Palabra de advertencia: Atención. Peligros: líquido inflamable (H226); nocivo en contacto con la piel (H312); irrita la piel (H315); puede causar alergia en la piel (H317); irritación ocular grave (H319); nocivo si se inhala (H332). Punto de inflamación: 23 °C. Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS8401-0024A (INFO 8401).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HDS8401-0024A%20%28INFO%208401%29.pdf))
+- **0060A, 0062A y 0064A bases.** Palabra de advertencia: Peligro. Peligros: líquido muy inflamable (H225); nocivo en contacto con la piel (H312); irrita la piel (H315); puede causar alergia en la piel (H317); irritación ocular grave (H319); nocivo si se inhala (H332). Punto de inflamación: 22 °C. Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS8401-0060A_0062A_0064A (INFO 8401).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HDS8401-0060A_0062A_0064A%20%28INFO%208401%29.pdf))
+- **0098A Negro.** Palabra de advertencia: Atención. Peligros: líquido inflamable (H226); nocivo en contacto con la piel (H312); irrita la piel (H315); puede causar alergia en la piel (H317); irritación ocular grave (H319); nocivo si se inhala (H332). Punto de inflamación: 28 °C. Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS8401-0098A (INFO 8401).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HDS8401-0098A%20%28INFO%208401%29.pdf))
 - Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 - No hay hoja de seguridad cargada para la 8401-0116A.
 

@@ -5,13 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Laca PU de 2 componentes pigmentada para madera y MDF
 - Revisión del documento: Abril 2018
-- Original: `originales/3330_0013_0098 (INFO 3330).pdf`
+- Original: `originales/3330_0013_0098 (INFO 3330).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/3330_0013_0098%20%28INFO%203330%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - La ficha no indica el código del catalizador. No suponerlo: hay catalizadores distintos (3320-B, 3340-B, 3390-B).
 - La ficha del thinner 3399-S menciona la 3330-0013A, pero no la 3330-0098A.
 - La velocidad de aire del túnel aparece como 0,5 m/min; confirmar la unidad.

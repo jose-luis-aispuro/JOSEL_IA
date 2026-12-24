@@ -5,8 +5,8 @@
 - Área: Elastómeros
 - Resumen: Pasta acrílica fibratada para grietas y fisuras
 - Revisión del documento: Septiembre 2022
-- Original: `originales/1610 (INFO 1610).pdf`
-- Cargado el: 2026-12-22
+- Original: `originales/FICHA TECNICA 1610.pdf`
+- Cargado el: 2026-12-22; documento recibido otra vez el 2026-12-24, sin cambios
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
@@ -78,7 +78,7 @@ Mampostería en general (Block de concreto, mampostería lisa, semi rugosa, rugo
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 24 meses. Hoja: revisión 06/09/2022. Archivo: `originales/HOJA DE SEGURIDAD 1610.pdf`
 
 ## Aprendizajes relacionados
 

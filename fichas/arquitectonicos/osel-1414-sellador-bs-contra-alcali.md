@@ -5,13 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Sellador base solvente para mampostería alcalina
 - Revisión del documento: Enero 2012
-- Original: `originales/FICHA TECNICA (INFO 1414).pdf`
+- Original: `originales/FICHA TECNICA (INFO 1414).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%201414%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - Documento de 2012: confirmar que siga vigente.
 
 ## Especificaciones de la ficha técnica

@@ -5,13 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Sellador base solvente, barrera contra humedad en muros
 - Revisión del documento: Enero 2013
-- Original: `originales/FICHA TECNICA (INFO 1415).pdf`
-- Cargado el: 2026-12-22
+- Original: `originales/FICHA TECNICA 1415.pdf`
+- Cargado el: 2026-12-22; documento recibido otra vez el 2026-12-24, sin cambios
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- Vida en almacén: 18 meses en la ficha y 24 en la hoja de seguridad. Usar 18.
 - Documento de 2013: confirmar que siga vigente.
 - Contradicción: en características dice que funciona en superficies secas o ligeramente húmedas; en el sistema pide que la superficie no esté húmeda.
 - Contradicción: especifica 2 manos y en el sistema dice 1 a 2. Por ser barrera de humedad, considerar 2.
@@ -84,7 +85,8 @@ Acabado: Aplicar 2 manos de Pintura Osel de acuerdo a la necesidad a satisfacer.
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser nocivo si se ingiere (H303); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); nocivo en contacto con la piel (H312); nocivo si se inhala (H332); irrita la piel (H315); puede causar defectos genéticos (H340); puede causar cáncer (H350). Punto de inflamación: 31 °C. Vida en almacén según la HDS: 24 meses. Hoja: revisión 16/03/2022. Archivo: `originales/HOJA DE SEGURIDAD 1415.pdf`
+- Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados
 

@@ -5,13 +5,15 @@
 - Área: Industriales
 - Resumen: Alquidálico anticorrosivo brillante. CONTIENE PLOMO
 - Revisión del documento: Mayo 2021
-- Original: `originales/FICHA TECNIA (2) (INFO 3000).pdf`
+- Original: `originales/FICHA TECNIA (2) (INFO 3000).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNIA%20%282%29%20%28INFO%203000%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- La ficha nueva de la línea 3000 ofrece estos colores sin metales pesados con los códigos 3010-100, 3012-100, 3017-100 y 3027-100. Confirmar con Osel si estas versiones con plomo ya se descontinuaron.
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - **Contiene plomo.** Aunque la ficha menciona "uso arquitectónico", ella misma prohíbe su uso en interiores de casas, restaurantes, escuelas, guarderías, áreas de juegos, juguetes y artículos para niños. Ofrecer ahí un producto libre de plomo.
 - No confundir con los colores Cope 3000 libres de plomo (3021, 3008, 3013, 3023, 3024 y 3098).
 
@@ -112,7 +114,7 @@ Acabado: Aplicar 2 manos de Esmalte Alquidálico Industrial Brillante Cope 3000.
 
 ## Seguridad (hoja de seguridad)
 
-- Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); nocivo en contacto con la piel (H312); irrita la piel (H315); nocivo si se inhala (H332); puede causar defectos genéticos (H340); puede causar cáncer (H350); puede dañar la fertilidad o al feto (H360). **Contiene compuestos de plomo.** Punto de inflamación: 36 °C. Vida en almacén según la HDS: 24 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 3000).pdf`
+- Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); nocivo en contacto con la piel (H312); irrita la piel (H315); nocivo si se inhala (H332); puede causar defectos genéticos (H340); puede causar cáncer (H350); puede dañar la fertilidad o al feto (H360). **Contiene compuestos de plomo.** Punto de inflamación: 36 °C. Vida en almacén según la HDS: 24 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 3000).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HOJA%20DE%20SEGURIDAD%20%28INFO%203000%29.pdf))
 - Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados

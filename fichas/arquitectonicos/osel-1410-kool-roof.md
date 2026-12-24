@@ -5,13 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Recubrimiento disipador de calor para techos
 - Revisión del documento: Marzo 2022
-- Original: `originales/FICHA TECNICA (INFO 1410).pdf`
-- Cargado el: 2026-12-22
+- Original: `originales/FICHA TECNICA 1410.pdf`
+- Cargado el: 2026-12-22; documento recibido otra vez el 2026-12-24, sin cambios
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- La ficha no indica vida en almacén; la hoja de seguridad da 12 meses.
 - No es impermeabilizante: la ficha lo describe solo como disipador de calor.
 - El rendimiento está por cubeta de 25 kg, mientras el envase se vende como cubeta de 19 litros.
 - Puede desgastar el equipo de aspersión por abrasión.
@@ -101,7 +102,7 @@ NOTA: Debido a las características del producto éste puede ejercer efecto abra
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 12 meses. Hoja: revisión 02/04/2019. Archivo: `originales/HOJA DE SEGURIDAD 1410.pdf`
 
 ## Aprendizajes relacionados
 

@@ -5,13 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Sellador vinil-acrílico para mampostería sin alcalinidad
 - Revisión del documento: Enero 2022
-- Original: `originales/FICHA TECNICA (INFO 1431).pdf`
+- Original: `originales/FICHA TECNICA (INFO 1431).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%201431%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - La ficha no aclara si el rendimiento es por litro de sellador concentrado o ya diluido. Ver PENDIENTES, punto 3.
 
 ## Especificaciones de la ficha técnica
@@ -88,7 +89,7 @@ Acabado: Aplicar 2 manos de Pintura Osel seleccionada de acuerdo a la necesidad 
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 24 meses. Hoja: revisión 08/05/2019. Archivo: `originales/HOJA DE SEGURIDAD 1431.pdf`
 
 ## Aprendizajes relacionados
 

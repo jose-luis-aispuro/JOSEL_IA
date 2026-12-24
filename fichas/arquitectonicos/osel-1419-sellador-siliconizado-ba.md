@@ -5,13 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Repelente al agua de silicón, apariencia natural
 - Revisión del documento: Enero 2022
-- Original: `originales/FICHA TECNICA (INFO 1419).pdf`
+- Original: `originales/FICHA TECNICA (INFO 1419).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%201419%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - **Producto cáustico.** Leer completas la advertencia y las precauciones antes de recomendarlo.
 - No aplicar pintura encima sin consultar: selladores y pinturas Osel piden no usarse sobre superficies tratadas recientemente con silicón.
 
@@ -99,7 +100,9 @@ Recomendaciones para su aplicación con equipo de aspersión airless
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- Palabra de advertencia: Peligro. Peligros: puede ser corrosivo para los metales (H290); provoca quemaduras graves en la piel y lesiones oculares (H314). Punto de inflamación: no indicado. Hoja: 9 de octubre de 2018. Archivo: `originales/HOJA DE SEGURIDAD 1419.pdf`
+- La hoja dice "Código: 1401" en el encabezado, pero describe el sellador siliconizado base agua: metil silicato de sodio al 1 - 25 % en agua. No confundirla con la del 1401.
+- Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados
 

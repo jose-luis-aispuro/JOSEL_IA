@@ -1,18 +1,20 @@
 # Esmalte Alquidálico Brillante Osel Oro Libre de Plomo
 
-- Código: 9100
+- Código: 9121, 9160, 9161, 9162, 9163, 9164
 - Marca / fabricante: Osel Oro / Pinturas Osel, S.A. de C.V.
 - Área: Industriales
-- Resumen: Alquidal acrílico brillante, libre de plomo
+- Resumen: Alquidal acrílico brillante, libre de plomo, blanco y bases. Línea 9100
 - Revisión del documento: Abril 2018
-- Original: `originales/FICHA TECNICA - BASE BLANCA (INFO 9100).pdf`
-- También: `originales/FICHA TECNICA - COLORES (INFO 9100).pdf` (mismo contenido)
+- Original: `originales/FICHA TECNICA - BASE BLANCA (INFO 9100).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20-%20BASE%20BLANCA%20%28INFO%209100%29.pdf))
+- También: `originales/FICHA TECNICA - COLORES (INFO 9100).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20-%20COLORES%20%28INFO%209100%29.pdf)) (mismo contenido)
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- Los colores básicos 9108 a 9198 ya tienen ficha nueva aparte (septiembre de 2026).
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - **Ventana de repintado:** recubrir antes de 8 horas o después de 24. Entre 8 y 24 horas no repintar (riesgo típico de arrugamiento en alquidálicos [Conocimiento general]).
 - Documento de 2018: confirmar que siga vigente.
 

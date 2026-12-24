@@ -4,6 +4,7 @@ const el = (tag, props = {}, ...hijos) => { const e = Object.assign(document.cre
 const plano = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const num = (n, d = 1) => n.toLocaleString('es-MX', { maximumFractionDigits: d });
 const REPO = 'https://github.com/jose-luis-aispuro/JOSEL_IA/blob/main/';
+const enlace = o => /^https:/.test(o) ? o : REPO + encodeURI(o);
 
 let D = [], FICHAS = [], HDS = [], DOC = {};
 let sample = null, db = null, user = null, uid = null, dueno = false;
@@ -72,7 +73,7 @@ function abrirFicha(f) {
   $('f-acc').replaceChildren(
     el('button', { type: 'button', textContent: 'Preguntar sobre este producto', onclick: () => { $('ficha').close(); location.hash = 'consulta'; $('texto').value = 'Sobre el ' + f.cods[0] + ' ' + f.nombre + ': '; ajustar(); $('texto').focus(); } }),
     f.calc && el('button', { type: 'button', textContent: 'Calcular material', onclick: () => { $('ficha').close(); $('c-prod').value = f.id + '|0'; cambioProd(); location.hash = 'calculadora'; } }) || '',
-    f.orig ? el('a', { href: REPO + encodeURI(f.orig), target: '_blank', rel: 'noopener', textContent: 'Abrir PDF original' }) : '');
+    f.orig ? el('a', { href: enlace(f.orig), target: '_blank', rel: 'noopener', textContent: 'Abrir PDF original' }) : '');
   $('f-cuerpo').replaceChildren(formato(f.md.replace(/^# .*\n/, '')));
   if (!$('ficha').open) $('ficha').showModal(); $('ficha').scrollTop = 0;
 }
@@ -96,7 +97,7 @@ function pintarCatalogo() {
   $('cuenta').textContent = FICHAS.length + ' productos con ficha técnica y ' + HDS.length + ' solo con hoja de seguridad.' + (q || filtro ? ' Mostrando ' + r.length + '.' : '');
   $('productos').replaceChildren(...r.map(([, f]) => {
     const h = f.t === 'h', b = el(h ? 'a' : 'button', { className: 'prod' });
-    if (h) Object.assign(b, { href: REPO + encodeURI(f.orig), target: '_blank', rel: 'noopener' }), b.style.cssText = 'color:inherit;text-decoration:none'; else { b.type = 'button'; b.onclick = () => abrirFicha(f); }
+    if (h) Object.assign(b, { href: enlace(f.orig), target: '_blank', rel: 'noopener' }), b.style.cssText = 'color:inherit;text-decoration:none'; else { b.type = 'button'; b.onclick = () => abrirFicha(f); }
     b.append(el('b', { textContent: f.cods.length > 3 && !h ? f.cods[0] + ' y ' + (f.cods.length - 1) + ' más' : f.cods.join(', ') }),
       el('span', {}, el('strong', { textContent: f.nombre }), el('small', { textContent: h ? 'Sin ficha técnica. Abre la hoja de seguridad.' : f.res }), !h && /contiene plomo/i.test(f.res) ? el('span', {}, el('br'), el('span', { className: 'etq', textContent: 'Contiene plomo' })) : null),
       el('small', { textContent: h ? 'Hoja de seguridad' : f.area + ', ' + f.rev }));

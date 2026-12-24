@@ -5,13 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Tinta para muebles de madera en interior
 - Revisión del documento: Sin fecha
-- Original: `originales/3310_3311_3312_3313_3314_3315 (INFO 3310, 3311, 3312, 3313, 3314, 3315).pdf`
+- Original: `originales/3310_3311_3312_3313_3314_3315 (INFO 3310, 3311, 3312, 3313, 3314, 3315).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/3310_3311_3312_3313_3314_3315%20%28INFO%203310%2C%203311%2C%203312%2C%203313%2C%203314%2C%203315%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - La densidad difiere: 0.836 en la ficha y ≈0.878 en la hoja de seguridad.
 
 ## Especificaciones de la ficha técnica
@@ -60,7 +61,7 @@ No mezclar con tintas de otras marcas. Durante su uso asegure buena ventilación
 
 ## Seguridad (hoja de seguridad)
 
-- Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser nocivo si se ingiere (H303); puede ser nocivo en contacto con la piel (H313); irrita la piel (H315); puede causar alergia en la piel (H317); lesiones oculares graves (H318); puede irritar las vías respiratorias (H335); puede causar somnolencia o vértigo (H336); puede dañar la fertilidad o al feto (H360). Punto de inflamación: 32 °C. Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS_3310_3311_3312_3313_3314_3315 (INFO 3310, 3311, 3312, 3313, 3314, 3315).pdf`
+- Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser nocivo si se ingiere (H303); puede ser nocivo en contacto con la piel (H313); irrita la piel (H315); puede causar alergia en la piel (H317); lesiones oculares graves (H318); puede irritar las vías respiratorias (H335); puede causar somnolencia o vértigo (H336); puede dañar la fertilidad o al feto (H360). Punto de inflamación: 32 °C. Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS_3310_3311_3312_3313_3314_3315 (INFO 3310, 3311, 3312, 3313, 3314, 3315).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HDS_3310_3311_3312_3313_3314_3315%20%28INFO%203310%2C%203311%2C%203312%2C%203313%2C%203314%2C%203315%29.pdf))
 - Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados

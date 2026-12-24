@@ -3,7 +3,7 @@
 - Marca / fabricante: Osel Oro / Pinturas Osel, S.A. de C.V.
 - Código: 1403
 - Área: Arquitectónicos (selladores)
-- Documentos originales: `originales/osel/1403/FICHA TECNICA.pdf` y `originales/osel/1403/HOJA DE SEGURIDAD.pdf`
+- Documentos originales: `originales/osel/1403/FICHA TECNICA.pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/osel/1403/FICHA%20TECNICA.pdf)) y `originales/osel/1403/HOJA DE SEGURIDAD.pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/osel/1403/HOJA%20DE%20SEGURIDAD.pdf))
 - Revisión o fecha del documento: ficha técnica, enero 2022; hoja de seguridad (HDS), versión 1, 07/05/2019
 - Cargado el: 2026-12-22
 
@@ -58,6 +58,7 @@
 
 ## Notas de revisión
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - La HDS pide evitar álcalis fuertes, mientras la ficha lo recomienda para superficies alcalinas. Interpretación de JOSEL, por confirmar con Osel: la HDS se refiere al contacto del producto líquido con químicos concentrados, no a mampostería ya fraguada.
 - La HDS lo describe como mezcla "en disolventes"; la ficha técnica indica que es base agua.
 

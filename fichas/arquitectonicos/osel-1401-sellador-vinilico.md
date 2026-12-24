@@ -5,8 +5,8 @@
 - Área: Arquitectónicos
 - Resumen: Sellador vinil-acrílico para mampostería sin alcalinidad
 - Revisión del documento: Enero 2022
-- Original: `originales/FICHA TECNICA (INFO 1401).pdf`
-- Cargado el: 2026-12-22
+- Original: `originales/FICHA TECNICA 1401.pdf`
+- Cargado el: 2026-12-22; documento recibido otra vez el 2026-12-24, sin cambios
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
@@ -88,7 +88,7 @@ Acabado: Aplicar 2 manos de Pintura Osel seleccionada de acuerdo a la necesidad 
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 24 meses. Hoja: revisión 07/05/2019. Archivo: `originales/HOJA DE SEGURIDAD 1401.pdf`
 
 ## Aprendizajes relacionados
 

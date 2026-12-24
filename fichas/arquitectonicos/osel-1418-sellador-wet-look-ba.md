@@ -5,14 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Sellador acrílico base agua, brillo de aspecto húmedo
 - Revisión del documento: Enero 2022
-- Original: `originales/FICHA TECNICA (INFO 1418).pdf`
+- Original: `originales/FICHA TECNICA (INFO 1418).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%201418%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
-Ninguna.
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 
 ## Especificaciones de la ficha técnica
 
@@ -85,7 +85,8 @@ Recomendaciones para su aplicación con Equipo de aspersión Airless
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- Palabra de advertencia: Atención. Peligros: irritación leve de la piel (H316). Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 24 meses. Hoja: revisión 29/05/2020. Archivo: `originales/HOJA DE SEGURIDAD 1418.pdf`
+- Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados
 

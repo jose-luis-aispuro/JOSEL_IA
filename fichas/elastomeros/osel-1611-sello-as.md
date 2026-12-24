@@ -5,8 +5,8 @@
 - Área: Elastómeros
 - Resumen: Sello acrílico concentrado para impermeabilizantes Osel
 - Revisión del documento: Noviembre 2021
-- Original: `originales/FICHA TECNICA (INFO 1611).pdf`
-- Cargado el: 2026-12-22
+- Original: `originales/FICHA TECNICA 1611.pdf`
+- Cargado el: 2026-12-22; documento recibido otra vez el 2026-12-24, sin cambios
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
@@ -87,7 +87,7 @@ Acabado: Aplicar de 1 a 2 manos de Impermeabilizante Osel seleccionado.
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 24 meses. Hoja: revisión 25/04/2019. Archivo: `originales/HOJA DE SEGURIDAD 1611.pdf`
 
 ## Aprendizajes relacionados
 

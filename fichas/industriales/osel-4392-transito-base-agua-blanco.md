@@ -5,13 +5,14 @@
 - Área: Industriales
 - Resumen: Acrílica base agua para señalamiento, sin plomo
 - Revisión del documento: Enero 2022
-- Original: `originales/FICHA TECNICA (INFO 4392).pdf`
+- Original: `originales/FICHA TECNICA (INFO 4392).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%204392%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - Contradicción de dilución: especifica 5 a 15 % de agua y en aplicación dice que se usa en forma directa.
 - Vida en almacén: 12 meses en la ficha y 6 en la hoja de seguridad. Usar 6 hasta confirmar.
 
@@ -105,7 +106,7 @@ Recomendaciones para su aplicación con Equipo de aspersión Airless
 
 ## Seguridad (hoja de seguridad)
 
-- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 6 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 4392).pdf`
+- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 6 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 4392).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HOJA%20DE%20SEGURIDAD%20%28INFO%204392%29.pdf))
 
 ## Aprendizajes relacionados
 

@@ -5,13 +5,14 @@
 - Área: Productos para aplicación
 - Resumen: Reductor rápido para fondos y lacas PU 3320, 3330 y 3340
 - Revisión del documento: Marzo 2023
-- Original: `originales/3399-S (INFO 3399-S).pdf`
+- Original: `originales/3399-S (INFO 3399-S).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/3399-S%20%28INFO%203399-S%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - Algunos códigos difieren de los de otras fichas: aquí aparece "3320-001A", "3330-0021A" y "3340-0098A".
 
 ## Especificaciones de la ficha técnica
@@ -49,7 +50,7 @@ Consulte la ficha técnica del producto a adelgazar para saber la proporción y 
 
 ## Seguridad (hoja de seguridad)
 
-- Palabra de advertencia: Peligro. Peligros: líquido muy inflamable (H225); puede ser nocivo si se ingiere (H303); nocivo en contacto con la piel (H312); irrita la piel (H315); irritación ocular grave (H319); nocivo si se inhala (H332); puede causar somnolencia o vértigo (H336). Punto de inflamación: 21 °C. Vida en almacén según la HDS: 24 meses. Archivo: `originales/HDS3399-S (INFO 3399-S).pdf`
+- Palabra de advertencia: Peligro. Peligros: líquido muy inflamable (H225); puede ser nocivo si se ingiere (H303); nocivo en contacto con la piel (H312); irrita la piel (H315); irritación ocular grave (H319); nocivo si se inhala (H332); puede causar somnolencia o vértigo (H336). Punto de inflamación: 21 °C. Vida en almacén según la HDS: 24 meses. Archivo: `originales/HDS3399-S (INFO 3399-S).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HDS3399-S%20%28INFO%203399-S%29.pdf))
 - Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados

@@ -5,13 +5,14 @@
 - Área: Elastómeros
 - Resumen: Sello acrílico para impermeabilizantes Osel
 - Revisión del documento: Septiembre 2022
-- Original: `originales/1601 (INFO 1601).pdf`
+- Original: `originales/1601 (INFO 1601).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/1601%20%28INFO%201601%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - Aclaración de dilución: no requiere adelgazarse, pero el sistema permite hasta 1:1 con agua para bajar la viscosidad.
 - Vida en almacén: 24 meses en la ficha y 30 en la hoja de seguridad. Usar 24.
 
@@ -92,7 +93,7 @@ Acabado: Aplicar de 1 a 2 manos de Impermeabilizante Osel seleccionado.
 
 ## Seguridad (hoja de seguridad)
 
-- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS1601 (INFO 1601).pdf`
+- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 30 meses. Archivo: `originales/HDS1601 (INFO 1601).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HDS1601%20%28INFO%201601%29.pdf))
 
 ## Aprendizajes relacionados
 

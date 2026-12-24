@@ -5,14 +5,15 @@
 - Área: Industriales
 - Resumen: Alquidal hule clorado para señalamiento. El amarillo contiene plomo
 - Revisión del documento: Mayo 2022
-- Original: `originales/FICHA TECNICA (INFO 4307).pdf`
-- También: `originales/FICHA TECNICA (INFO 4308).pdf` (duplicado)
+- Original: `originales/FICHA TECNICA (INFO 4307).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%204307%29.pdf))
+- También: `originales/FICHA TECNICA (INFO 4308).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%204308%29.pdf)) (duplicado)
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - **El amarillo 4307 contiene sulfocromato de plomo** según su hoja de seguridad; la ficha técnica no lo menciona. El blanco 4308 no lo reporta. Alternativa sin plomo: 4391 base agua.
 - **Seguridad:** la ficha indica "ácido muriático/agua 3/1 o 5/1", lo que leído literalmente sería más ácido que agua. Las fichas 4391 y 4392 indican 3/1 (agua/ácido). Usar 3 partes de agua por 1 de ácido, agregando siempre el ácido al agua. Ver PENDIENTES, punto 2.
 - El rendimiento de 30 ± 2 m lineales/L equivale a unos 12 - 14 mils húmedos, más que los 8 - 9 mils recomendados. Confirmar con Osel.
@@ -93,8 +94,8 @@ Recomendaciones para su aplicación con Equipo de Aspersión Airless
 
 ## Seguridad (hoja de seguridad)
 
-- **4307 Amarillo.** Palabra de advertencia: Peligro. Peligros: líquido muy inflamable (H225); nocivo en contacto con la piel (H312); irrita la piel (H315); nocivo si se inhala (H332); susceptible de causar cáncer (H351); puede dañar la fertilidad o al feto (H360); puede dañar órganos por exposición repetida (H373). **Contiene compuestos de plomo.** Punto de inflamación: 20 °C. Vida en almacén según la HDS: 6 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 4307).pdf`
-- **4308 Blanco.** Palabra de advertencia: Peligro. Peligros: líquido muy inflamable (H225); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); nocivo en contacto con la piel (H312); irrita la piel (H315); nocivo si se inhala (H332); susceptible de dañar la fertilidad o al feto (H361); puede dañar órganos por exposición repetida (H373). Punto de inflamación: 18 °C. Vida en almacén según la HDS: 6 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 4308).pdf`
+- **4307 Amarillo.** Palabra de advertencia: Peligro. Peligros: líquido muy inflamable (H225); nocivo en contacto con la piel (H312); irrita la piel (H315); nocivo si se inhala (H332); susceptible de causar cáncer (H351); puede dañar la fertilidad o al feto (H360); puede dañar órganos por exposición repetida (H373). **Contiene compuestos de plomo.** Punto de inflamación: 20 °C. Vida en almacén según la HDS: 6 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 4307).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HOJA%20DE%20SEGURIDAD%20%28INFO%204307%29.pdf))
+- **4308 Blanco.** Palabra de advertencia: Peligro. Peligros: líquido muy inflamable (H225); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); nocivo en contacto con la piel (H312); irrita la piel (H315); nocivo si se inhala (H332); susceptible de dañar la fertilidad o al feto (H361); puede dañar órganos por exposición repetida (H373). Punto de inflamación: 18 °C. Vida en almacén según la HDS: 6 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 4308).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HOJA%20DE%20SEGURIDAD%20%28INFO%204308%29.pdf))
 - Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados

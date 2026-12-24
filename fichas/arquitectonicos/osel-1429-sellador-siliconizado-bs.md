@@ -5,8 +5,8 @@
 - Área: Arquitectónicos
 - Resumen: Repelente al agua de silicón base solvente
 - Revisión del documento: Enero 2012
-- Original: `originales/FICHA TECNICA (INFO 1429).pdf`
-- Cargado el: 2026-12-22
+- Original: `originales/FICHA TECNICA 1429.pdf`
+- Cargado el: 2026-12-22; documento recibido otra vez el 2026-12-24, sin cambios
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
@@ -92,7 +92,8 @@ Recomendaciones para su aplicación con Equipo de Aspersión Airless
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); irrita la piel (H315); puede causar defectos genéticos (H340); puede causar cáncer (H350); puede dañar órganos por exposición repetida (H373). Punto de inflamación: 39 °C. Vida en almacén según la HDS: 24 meses. Hoja: revisión 26/11/2021. Archivo: `originales/HOJA DE SEGURIDAD 1429.PDF`
+- Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados
 

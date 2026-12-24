@@ -5,14 +5,15 @@
 - Área: Industriales
 - Resumen: Alquidálico anticorrosivo mate, libre de plomo
 - Revisión del documento: Julio 2015
-- Original: `originales/FICHA TECNICA (INFO 8000).pdf`
-- También: `originales/FICHA TECNICA (INFO 8098).pdf` (duplicado)
+- Original: `originales/FICHA TECNICA (INFO 8000).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%208000%29.pdf))
+- También: `originales/FICHA TECNICA (INFO 8098).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%208098%29.pdf)) (duplicado)
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - Documento de 2015: confirmar que siga vigente.
 - La nota de mezcla menciona "8800"; por el contexto parece un error y debe ser 8000.
 
@@ -122,8 +123,8 @@ Acabado: Aplicar 2 manos de Esmalte Alquidálico Anticorrosivo Mate Osel Plata 8
 
 ## Seguridad (hoja de seguridad)
 
-- **8021 y bases.** Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); puede ser nocivo en contacto con la piel (H313); irrita la piel (H315); nocivo si se inhala (H332); puede causar defectos genéticos (H340); puede causar cáncer (H350). Punto de inflamación: 36 °C. Vida en almacén según la HDS: 24 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 8000).pdf`
-- **8098 Negro.** Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); nocivo en contacto con la piel (H312); irrita la piel (H315); nocivo si se inhala (H332); puede causar defectos genéticos (H340); puede causar cáncer (H350). Punto de inflamación: 30 °C. Vida en almacén según la HDS: 24 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 8098).pdf`
+- **8021 y bases.** Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); puede ser nocivo en contacto con la piel (H313); irrita la piel (H315); nocivo si se inhala (H332); puede causar defectos genéticos (H340); puede causar cáncer (H350). Punto de inflamación: 36 °C. Vida en almacén según la HDS: 24 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 8000).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HOJA%20DE%20SEGURIDAD%20%28INFO%208000%29.pdf))
+- **8098 Negro.** Palabra de advertencia: Peligro. Peligros: líquido inflamable (H226); puede ser mortal si se ingiere y entra en las vías respiratorias (H304); nocivo en contacto con la piel (H312); irrita la piel (H315); nocivo si se inhala (H332); puede causar defectos genéticos (H340); puede causar cáncer (H350). Punto de inflamación: 30 °C. Vida en almacén según la HDS: 24 meses. Archivo: `originales/HOJA DE SEGURIDAD (INFO 8098).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HOJA%20DE%20SEGURIDAD%20%28INFO%208098%29.pdf))
 - Equipo de protección, primeros auxilios y derrames: consultar las secciones 4, 6 y 8 de la hoja de seguridad.
 
 ## Aprendizajes relacionados

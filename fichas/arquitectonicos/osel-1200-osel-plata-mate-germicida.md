@@ -1,12 +1,12 @@
 # Pintura Emulsionada Acrílica Mate Osel Plata Germicida
 
-- Código: 1200
+- Código: 1221, 1260, 1261, 1262
 - Marca / fabricante: Osel Plata / Pinturas Osel, S.A. de C.V.
 - Área: Arquitectónicos
-- Resumen: Acrílica mate antigérmenes, categoría AA, 15 años
+- Resumen: Acrílica mate antigérmenes, categoría AA, 15 años. Línea 1200
 - Revisión del documento: Marzo 2024
-- Original: `originales/FICHA TECNICA (INFO 1200).pdf`
-- Cargado el: 2026-12-22
+- Original: `originales/FICHA TECNICA 1221.pdf`
+- Cargado el: 2026-12-22; documento recibido otra vez el 2026-12-24, sin cambios
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
@@ -108,7 +108,7 @@ Acabado: Aplicar 2 manos de Pintura Emulsionada Acrílica Mate Osel Plata Germic
 
 ## Seguridad (hoja de seguridad)
 
-Hoja de seguridad no cargada. Pedirla antes de dar indicaciones de seguridad específicas.
+- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 24 meses. Hoja: revisión 04/09/2023. Archivo: `originales/HOJA DE SEGURIDAD 1221.pdf`
 
 ## Aprendizajes relacionados
 

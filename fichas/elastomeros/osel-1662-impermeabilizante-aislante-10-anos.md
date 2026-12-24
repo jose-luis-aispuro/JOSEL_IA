@@ -5,13 +5,14 @@
 - Área: Elastómeros
 - Resumen: Acrílico aislante térmico, sin malla obligatoria
 - Revisión del documento: Noviembre 2021
-- Original: `originales/FICHA TECNICA (INFO 1662).pdf`
+- Original: `originales/FICHA TECNICA (INFO 1662).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%201662%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - **Ojo con la unidad:** aquí el consumo es en litros por m² (1.1 - 1.3 L/m² a dos manos), no en m²/L.
 - Contradicción de temperatura: en limitaciones dice 7 a 40 °C y en aplicación 10 a 33 °C. Usar el rango más estricto, 10 a 33 °C.
 - Vida en almacén de solo 12 meses, menor que la de los demás impermeabilizantes.

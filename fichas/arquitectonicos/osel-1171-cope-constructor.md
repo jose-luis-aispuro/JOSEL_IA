@@ -5,14 +5,14 @@
 - Área: Arquitectónicos
 - Resumen: Copolímero acrílico mate, categoría B, 3 años
 - Revisión del documento: 14/07/2022
-- Original: `originales/FICHA TECNICA (INFO 1171).pdf`
+- Original: `originales/FICHA TECNICA (INFO 1171).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%201171%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
-Ninguna.
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 
 ## Especificaciones de la ficha técnica
 

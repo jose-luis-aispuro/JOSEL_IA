@@ -5,13 +5,14 @@
 - Área: Elastómeros
 - Resumen: Acrílico fibratado 5 años, malla solo en puntos críticos
 - Revisión del documento: Noviembre 2021
-- Original: `originales/FICHA TECNICA (INFO 1673).pdf`
+- Original: `originales/FICHA TECNICA (INFO 1673).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/FICHA%20TECNICA%20%28INFO%201673%29.pdf))
 - Cargado el: 2026-12-22
 
 Valores transcritos de la ficha. Lo que no aparece aquí, la ficha no lo indica.
 
 ## Observaciones de JOSEL
 
+- **Sin documento nuevo:** no llegó ficha actualizada en la carga de diciembre de 2026. Estos datos son de la ficha anterior; confirmar con Osel que el producto y la ficha sigan vigentes.
 - La ficha expresa el rendimiento en m²/L, pero es probable que la unidad correcta sea **L/m²** (ver PENDIENTES, punto 1). No calcular material con este dato hasta confirmarlo con Osel.
 - La ficha menciona brocha, rodillo o cepillo de ixtle; no menciona equipo de aspersión. Al contener fibras, no recomendar airless sin confirmarlo con Osel.
 - La ficha no menciona certificación ONNCCE para este color; la versión blanca sí la tiene.
@@ -86,7 +87,7 @@ Concreto. Si la superficie aún no ha curado, es decir, está fresco debe dejars
 
 ## Seguridad (hoja de seguridad)
 
-- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 30 meses. Archivo: `originales/HOJA SEGURIDAD (INFO 1673).pdf`
+- No clasificado como peligroso. Punto de inflamación: No inflamable (>93 °C). Vida en almacén según la HDS: 30 meses. Archivo: `originales/HOJA SEGURIDAD (INFO 1673).pdf` ([copia anterior](https://github.com/jose-luis-aispuro/JOSEL_IA/blob/aef3c59/originales/HOJA%20SEGURIDAD%20%28INFO%201673%29.pdf))
 
 ## Aprendizajes relacionados
 
