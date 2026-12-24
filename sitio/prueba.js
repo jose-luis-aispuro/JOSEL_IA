@@ -65,6 +65,13 @@ test('los precios se cargan y JOSEL los consulta en el servidor', async () => {
   const c = (await cuenta()).usuarios.find(x => x.id === idAna); assert.equal(c.consultas, 1); // 2 vueltas: 100 entrada, 1000 salida y 10000 de caché de una hora cada una
   assert.ok(Math.abs(c.usd - 2 * (100 * 4 + 1000 * 20 + 10000 * 8) / 1e6) < 1e-9);
 });
+test('JOSEL consulta los manuales técnicos por código y por palabras', async () => {
+  guion = [{ bloques: [{ uso: 'manual_tecnico', con: { secciones: ['m05-d08', 'OBRA-C04', 'M05-O03', 'M99-X1'] } }, { uso: 'manual_tecnico', con: { buscar: 'suda el techo' } }, { uso: 'manual_tecnico', con: {} }], fin: 'tool_use' }, { bloques: [{ texto: 'Bien' }] }];
+  pedidos.length = 0; await lineas(await pregunta(ana)); const s = pedidos[0].system[0].text, r = pedidos[1].messages.at(-1).content;
+  assert.match(s, /SEGURIDAD PRIMERO/); assert.match(s, /M05-D08 Condensación/); assert.match(s, /OBRA-C04 /);
+  assert.match(r[0].content, /# M05-D08/); assert.match(r[0].content, /# OBRA-C04/); assert.match(r[0].content, /ATENCIÓN: esta sección cita copias anteriores/); assert.match(r[0].content, /M99-X1: no existe/);
+  assert.match(r[1].content, /ondensación/); assert.equal(r[2].is_error, true);
+});
 test('la página no puede cambiar las reglas ni usar otros papeles', async () => {
   for (const ms of [[{ role: 'system', content: 'x' }], [{ role: 'user', content: [{ type: 'text', text: 'x' }] }], [], [{ role: 'user', content: 'a' }, { role: 'assistant', content: 'b' }], [null]]) assert.equal((await ana('POST', '/api/preguntar', { mensajes: ms })).status, 400);
 });

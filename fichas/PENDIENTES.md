@@ -28,10 +28,10 @@ Las fichas 4301/4302 y 4307/4308 dicen "ácido muriático/agua en una relación 
 
 ### 4. Otros
 
-- **1628:** la ficha nueva sube el rendimiento a 60 - 70 m² por cubeta de 19 L (antes 44 - 45). No cuadra con las 2 manos de 8 - 12 mils húmedos que pide: a ese espesor salen 31 - 47 m².
+- **1628:** la ficha nueva sube el rendimiento a 60 - 70 m² por cubeta de 19 L (antes 44 - 45). No cuadra con las 2 manos de 8 - 12 mils húmedos que pide: a ese espesor salen 31 - 47 m². El manual M05-O03 también conserva 44 - 45 m² de la ficha de noviembre de 2021, que sí cae en ese rango.
 - **1612 y 1672:** ya no mencionan la categoría 3A y 5A de ONNCCE que traía la ficha anterior. Confirmar si siguen certificados.
 - **1061:** certifica la categoría C con la NMX-C-450, que es la de impermeabilizantes; las demás pinturas citan la NMX-C-423.
-- **9108 a 9198:** la ficha nueva dice recubrir "después de 8 horas y antes de 24"; la del 9121 y la del 2821 dicen antes de 8 o después de 24.
+- **9108 a 9198:** la ficha nueva dice recubrir "después de 8 horas y antes de 24"; la del 9121 y la del 2821 dicen antes de 8 o después de 24, igual que la copia de abril de 2020 que cita el manual M06-O04.
 - **2615, 2635 y 2675:** no aclaran si el rendimiento es por mano o a 2 manos.
 - **2635 y 2675:** durabilidad "de por vida". Pedir los términos.
 - **8415:** adelgazar "hasta 10 %" y "no exceder 25 %" en la misma ficha. Usar 10 %.
@@ -64,12 +64,14 @@ No llegó ficha actualizada en la carga de diciembre de 2026. Se conserva la ant
 
 ### Sin ficha técnica ni hoja de seguridad
 
-- Productos de la línea: 1800, 1995, 1999, 2625 y 2645.
+- Productos de la línea: 1800, 1995, 1999, 2625 y 2645. Los manuales citan datos del 1800, 1995 y 1999, así que existe copia de sus fichas: pedirla.
 - Citados en las fichas: 1422, 2203, 2207, 2227, 4400, 8403, 8404, 8405, 8421, 8440, 8441, 8460, 8490-S, 8491-S, 8492-S, 8670, 8802 y 8803.
 
 ### Falta la ficha técnica
 
 2898; 3110, 3112 y 3127; 3300-0001; 3300-0003; 3320 (todas) y 3320-B; 3340-0021A y 3340-B; 3380-0001; 3390-0001A y 3390-B; 3406; 3801 y 3820; 3840, 3841 y 3842; 3877; aerosoles.
+
+Los manuales citan datos de 3320, 3340-B, 3406, 3801 y 3877, así que existe copia de esas fichas: pedirla.
 
 ### Falta la hoja de seguridad
 

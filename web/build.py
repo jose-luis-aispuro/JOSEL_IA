@@ -1,4 +1,4 @@
-"""Genera web/datos.json a partir de fichas/ y aprendizaje-pymasa.md.
+"""Genera web/datos.json a partir de fichas/, conocimiento/ y aprendizaje-pymasa.md.
 Uso: python3 web/build.py   (después, volver a publicar la carpeta web/)"""
 import json, re, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
@@ -82,10 +82,21 @@ for l in solo.splitlines():
         out.append(dict(t='h', cod=cod.strip(), cods=[x.strip() for x in cod.split(',')], nombre=m[1][len(cod):].strip(), orig=m[2]))
 for i, f in (('guia', F / 'GUIA-SELECCION.md'), ('pendientes', F / 'PENDIENTES.md'), ('seguridad', F / 'SEGURIDAD.md'), ('aprendizajes', R / 'aprendizaje-pymasa.md')):
     out.append(dict(t='d', id=i, md=limpiar(f.read_text())))
+# Manuales técnicos: un registro por sección, para que el chat lea solo la que necesita
+for pre, arch, nom in (('OBRA', 'obra-v1', 'Obra'), ('M03', 'm03-patologia', 'Patología de la construcción'), ('M05', 'm05-humedades', 'Humedades e impermeabilización'), ('M06', 'm06-quimica', 'Química de recubrimientos')):
+    for s in re.split(r'^## ', (R / 'conocimiento' / (arch + '.md')).read_text(), flags=re.M)[1:]:
+        tit, _, md = s.partition('\n')
+        m = re.match(r'(\S+?) [·|] (.+)', tit)
+        cod, tit = m.groups() if m else ('REF', tit)
+        if cod == 'REF' and pre != 'OBRA': continue  # directorio de M03: solo repite los rangos de códigos
+        cods = ['OBRA-' + cod if pre == 'OBRA' else cod] + (['M03-91'] if cod == 'M03-90' else [])
+        out.append(dict(t='m', id='m-' + cods[0], cod=cods[0], cods=cods, nombre=re.sub(r' \[[A-Z, ]+\]$', '', tit), area='Manuales técnicos', res='Manual de ' + nom.lower(), rev='dic 2026',
+                        **({'cat': 1} if re.match(r'M0[56]-O|M03-93', cod) else {}), md=md.strip()))
+assert len({c for x in out if x['t'] == 'm' for c in x['cods']}) == sum(len(x['cods']) for x in out if x['t'] == 'm')
 assert not set(CALC) - usados, set(CALC) - usados
 (R / 'web/datos.json').write_text('[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False) for x in out) + '\n]\n')
-n = [sum(x['t'] == k for x in out) for k in 'fhd']
-print('fichas %d · solo HDS %d · documentos %d' % tuple(n))
+n = [sum(x['t'] == k for x in out) for k in 'fhdm']
+print('fichas %d · solo HDS %d · documentos %d · temas de manuales %d' % tuple(n))
 if __name__ == '__main__':
     for x in out:
         if x['t'] == 'f': print(x['cod'], '|', x['nombre'][:45], '|', x['env'], '|', 'calc' if x['calc'] else '-', '|', x['orig'])

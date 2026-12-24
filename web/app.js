@@ -11,7 +11,7 @@ let historial = [], propuestas = [], nombres = {};
 /* ---------- Texto con formato (solo nodos, nunca HTML) ---------- */
 function linea(s) {
   const out = document.createDocumentFragment();
-  const re = /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^)\s]+)\)|\[((?:Fichas?|HDS|AP-|Conocimiento|Precios|Contratipos)[^\]]*)\]|<br>/g;
+  const re = /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^)\s]+)\)|\[((?:Fichas?|HDS|AP-|Conocimiento|Manual|Precios|Contratipos)[^\]]*)\]|<br>/g;
   let i = 0, m;
   while ((m = re.exec(s))) {
     out.append(s.slice(i, m.index)); i = re.lastIndex;
@@ -20,7 +20,9 @@ function linea(s) {
     else if (m[3]) out.append(/^https:\/\//.test(m[4]) ? el('a', { href: m[4], target: '_blank', rel: 'noopener', textContent: m[3] }) : m[3]);
     else if (m[5]) {
       const cods = m[5].startsWith('Ficha') ? [...new Set(m[5].match(/\d{4}(?:-[SB])?/g) || [])].filter(c => buscarFicha(c)) : [];
-      if (!cods.length) out.append(el('span', { className: 'fte', textContent: '[' + m[5] + ']' }));
+      const man = m[5].startsWith('Manual') ? [...new Set(m[5].match(/(?:M0\d|OBRA)-[A-Z]?\d+/g) || [])].map(buscarManual).filter(Boolean) : [];
+      if (man.length) { if (man.length > 1) out.append('['); man.forEach((x, k) => out.append(k ? ', ' : '', el('button', { type: 'button', className: 'cita', textContent: 'Manual ' + x.cod, onclick: () => abrirFicha(x) }))); if (man.length > 1) out.append(']'); }
+      else if (!cods.length) out.append(el('span', { className: 'fte', textContent: '[' + m[5] + ']' }));
       else if (cods.length === 1) out.append(cita(cods[0], m[5]));
       else { out.append('['); cods.forEach((c, k) => out.append(k ? ', ' : '', cita(c, 'Ficha ' + c))); out.append(']'); }
     } else out.append(el('br'));
@@ -67,11 +69,11 @@ function abrirFicha(f) {
   if (!f) return; abierta = f.id;
   $('f-tit').textContent = f.cods[0] + ' ' + f.nombre;
   $('f-acc').replaceChildren(
-    el('button', { type: 'button', textContent: 'Preguntar sobre este producto', onclick: () => { $('ficha').close(); location.hash = 'consulta'; $('texto').value = 'Sobre el ' + f.cods[0] + ' ' + f.nombre + ': '; ajustar(); $('texto').focus(); } }),
+    el('button', { type: 'button', textContent: f.t === 'm' ? 'Preguntar sobre este tema' : 'Preguntar sobre este producto', onclick: () => { $('ficha').close(); location.hash = 'consulta'; $('texto').value = 'Sobre el ' + f.cods[0] + ' ' + f.nombre + ': '; ajustar(); $('texto').focus(); } }),
     f.calc && el('button', { type: 'button', textContent: 'Calcular material', onclick: () => { $('ficha').close(); $('c-prod').value = f.id + '|0'; cambioProd(); location.hash = 'calculadora'; } }) || '',
     f.orig ? el('a', { href: enlace(f.orig), target: '_blank', rel: 'noopener', textContent: f.t === 'h' ? 'Abrir hoja de seguridad' : 'Abrir PDF original' }) : '');
-  const com = comercialDe(f.cods);
-  $('f-cuerpo').replaceChildren(...(com ? [formato(com)] : []), formato(f.md ? (com ? '## Ficha técnica\n' : '') + f.md.replace(/^# .*\n/, '') : 'Este producto no tiene ficha técnica cargada. No dar datos técnicos hasta recibirla.'));
+  const com = comercialDe(f.cods), nota = f.t === 'm' && (f.cat ? 'Esta sección cita copias anteriores de fichas. Para datos de un producto, consulta su ficha en el catálogo.' : 'Manual técnico pendiente de validar por un responsable técnico.');
+  $('f-cuerpo').replaceChildren(...(nota ? [el('p', {}, el('small', { textContent: nota }))] : []), ...(com ? [formato(com)] : []), formato(f.md ? (com ? '## Ficha técnica\n' : '') + f.md.replace(/^# .*\n/, '') : 'Este producto no tiene ficha técnica cargada. No dar datos técnicos hasta recibirla.'));
   if (!$('ficha').open) $('ficha').showModal(); $('ficha').scrollTop = 0;
 }
 $('f-x').onclick = () => $('ficha').close();
@@ -80,9 +82,9 @@ $('ficha').onclick = e => { if (e.target === $('ficha')) $('ficha').close(); };
 
 function pintarCatalogo() {
   const q = $('q').value.trim(), solo = { 'Solo hoja de seguridad': 'h', 'Sin ficha, con precio': 'p' }[filtro];
-  let r = [...FICHAS, ...HDS, ...SOLOP].filter(f => !filtro || (solo ? f.t === solo : f.area === filtro)).map(f => [puntuar(f, q), f]).filter(x => x[0] > 0);
+  let r = filtro === 'Manuales técnicos' ? MAN.map(f => [puntuar(f, q), f]).filter(x => x[0] > 0) : [...FICHAS, ...HDS, ...SOLOP].filter(f => !filtro || (solo ? f.t === solo : f.area === filtro)).map(f => [puntuar(f, q), f]).filter(x => x[0] > 0);
   if (q) r.sort((a, b) => b[0] - a[0]);
-  $('cuenta').textContent = FICHAS.length + ' productos con ficha técnica, ' + HDS.length + ' solo con hoja de seguridad' + (SOLOP.length ? ' y ' + SOLOP.length + ' con precio o contratipo, sin ficha.' : '.') + (q || filtro ? ' Mostrando ' + r.length + '.' : '');
+  $('cuenta').textContent = filtro === 'Manuales técnicos' ? MAN.length + ' temas de obra, patología, humedades y química.' + (q ? ' Mostrando ' + r.length + '.' : '') : FICHAS.length + ' productos con ficha técnica, ' + HDS.length + ' solo con hoja de seguridad' + (SOLOP.length ? ' y ' + SOLOP.length + ' con precio o contratipo, sin ficha.' : '.') + (q || filtro ? ' Mostrando ' + r.length + '.' : '');
   $('productos').replaceChildren(...r.map(([, f]) => {
     const h = f.t === 'h' && !comercialDe(f.cods), sf = f.t === 'h', b = el(h ? 'a' : 'button', { className: 'prod' });
     if (h) Object.assign(b, { href: enlace(f.orig), target: '_blank', rel: 'noopener' }), b.style.cssText = 'color:inherit;text-decoration:none'; else { b.type = 'button'; b.onclick = () => abrirFicha(f); }
@@ -94,7 +96,7 @@ function pintarCatalogo() {
   if (!r.length) $('productos').append(el('p', { textContent: 'No hay productos con esa búsqueda. Prueba con el código o una sola palabra.' }));
 }
 function pintarFiltros() {
-  $('filtros').replaceChildren(...['', ...new Set(FICHAS.map(f => f.area)), 'Solo hoja de seguridad', ...(SOLOP.length ? ['Sin ficha, con precio'] : [])].map(a => { const b = el('button', { type: 'button', textContent: a || 'Todos', onclick: () => { filtro = a; pintarFiltros(); pintarCatalogo(); } }); b.setAttribute('aria-pressed', String(filtro === a)); return b; }));
+  $('filtros').replaceChildren(...['', ...new Set(FICHAS.map(f => f.area)), 'Solo hoja de seguridad', ...(SOLOP.length ? ['Sin ficha, con precio'] : []), ...(MAN.length ? ['Manuales técnicos'] : [])].map(a => { const b = el('button', { type: 'button', textContent: a || 'Todos', onclick: () => { filtro = a; pintarFiltros(); pintarCatalogo(); } }); b.setAttribute('aria-pressed', String(filtro === a)); return b; }));
 }
 
 /* ---------- Calculadora ---------- */
@@ -143,7 +145,7 @@ async function preguntar(t) {
     let ctx = '';
     if (SITIO) op.onPaso = x => { paso.textContent = x; };
     else if (ctx = contexto(), (await sample.limits().catch(() => null))?.tools) op.tools = herramientas(x => { paso.textContent = x; });
-    else { op.cache = false; ctx += '\n\nNo hay herramientas en esta vista. Fichas relacionadas:\n\n' + FICHAS.map(f => [puntuar(f, t), f]).sort((a, b) => b[0] - a[0]).slice(0, 6).map(x => x[1].md).join('\n\n=====\n\n'); }
+    else { op.cache = false; ctx += '\n\nNo hay herramientas en esta vista. Fichas relacionadas:\n\n' + FICHAS.map(f => [puntuar(f, t), f]).sort((a, b) => b[0] - a[0]).slice(0, 6).map(x => x[1].md).join('\n\n=====\n\n') + '\n\nSecciones relacionadas de los manuales:\n\n' + MAN.map(f => [puntuar(f, t), f]).sort((a, b) => b[0] - a[0]).slice(0, 4).map(x => '# ' + x[1].cod + ' ' + x[1].nombre + '\n' + x[1].md).join('\n\n=====\n\n'); }
     const r = await sample(SITIO ? msgs : [{ role: 'user', content: ctx }, ...msgs], op);
     c.msgs.push({ role: 'assistant', content: r.text, ...(r.truncated ? { corte: 'La respuesta quedó cortada. Pide que continúe.' } : {}) });
   } catch (e) {
